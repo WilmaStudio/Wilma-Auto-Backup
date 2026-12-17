@@ -32,7 +32,7 @@ Open **Edit → Preferences → Save & Load → Wilma Backup**.
 | Minutes | 5 |
 | Keep (per project) | 5 |
 | Folder | `Documents/Blender Backups` |
-| Save next to the project | off |
+| Save next to the project | on |
 | Backup on every Save | on |
 | Compress | on |
 

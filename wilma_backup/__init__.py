@@ -1,7 +1,7 @@
 bl_info = {
     "name": "Wilma Backup",
     "author": "Wilma Studio - wilmastudio.co",
-    "version": (1, 1, 2),
+    "version": (1, 1, 3),
     "blender": (4, 2, 0),
     "location": "Preferences > Save & Load > Wilma Backup",
     "description": "Timed automatic backups for every project",
@@ -299,7 +299,7 @@ class WilmaBackupPreferences(bpy.types.AddonPreferences):
     next_to_project: bpy.props.BoolProperty(
         name="Save next to the project (in a Backup folder)",
         description="Saved projects go to a 'Backup' folder beside the .blend file",
-        default=False)
+        default=True)
     folder: bpy.props.StringProperty(
         name="Backup Folder", subtype='DIR_PATH', default=default_folder())
     backup_on_save: bpy.props.BoolProperty(name="Also backup on every Save", default=True)
